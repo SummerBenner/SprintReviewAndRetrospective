@@ -44,3 +44,10 @@ For leadership review: Present the slide deck during sprint closeout meetings.
 Author
 Summer Benner— Agile practitioner, technical troubleshooter, and reflective writer. Focused on clarity, compliance, and continuous improvement.
 Identify actionable improvements for future sprints
+This repository contains the final Sprint Review and Retrospective deliverable for CS 250: Software Development Lifecycle. It showcases the Agile and Scrum practices applied throughout the course and reflects on team performance, sprint outcomes, and continuous improvement strategies.
+
+UPDATE:
+This artifact is part of my Computer Science portfolio, designed to demonstrate my technical growth, collaborative skills, and ability to apply Agile methodologies in real-world development scenarios.
+This repository contains the final Sprint Review and Retrospective deliverable for CS 250: Software Development Lifecycle. It showcases the Agile and Scrum practices applied throughout the course and reflects on team performance, sprint outcomes, and continuous improvement strategies.
+
+This artifact is part of my Computer Science portfolio, designed to demonstrate my technical growth, collaborative skills, and ability to apply Agile methodologies in real-world development scenarios.
