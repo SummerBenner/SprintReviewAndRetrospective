@@ -51,3 +51,13 @@ This artifact is part of my Computer Science portfolio, designed to demonstrate 
 This repository contains the final Sprint Review and Retrospective deliverable for CS 250: Software Development Lifecycle. It showcases the Agile and Scrum practices applied throughout the course and reflects on team performance, sprint outcomes, and continuous improvement strategies.
 
 This artifact is part of my Computer Science portfolio, designed to demonstrate my technical growth, collaborative skills, and ability to apply Agile methodologies in real-world development scenarios.
+
+How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
+Interpreting user needs begins with active listening and translating vague requirements into actionable, testable features. Creating user stories is essential because it reframes technical tasks in terms of user value. A well-written user story clarifies the “who,” “what,” and “why,” which helps prioritize features that deliver the most impact. It also ensures that development stays aligned with the end-user’s goals, not just technical specifications.
+
+How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+I approach development with a structured, iterative mindset. I break down complex problems into manageable tasks, prioritize based on value and feasibility, and continuously test and refine. Agile processes like daily stand-ups, sprint planning, and retrospectives help maintain momentum and adaptability. In future projects, I plan to continue using backlog grooming, time-boxed sprints, and incremental delivery to ensure transparency, accountability, and continuous improvement.
+
+What does it mean to be a good team member in software development?
+Being a good team member means more than just writing clean code. It involves clear communication, respecting deadlines, and supporting others through collaboration and feedback. It also means being open to critique, taking ownership of mistakes, and contributing to a culture of trust and shared responsibility. In Agile teams, this includes active participation in ceremonies and a commitment to delivering value as a unit—not just as individuals.
+
